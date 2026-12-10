@@ -1,0 +1,21 @@
+{
+  "documents": {
+    "d": "Alpha beta"
+  },
+  "citations": [
+    {
+      "id": "a",
+      "source": "d",
+      "start": 0,
+      "end": 5,
+      "quote": "Alpha"
+    },
+    {
+      "id": "b",
+      "source": "d",
+      "start": 6,
+      "end": 10,
+      "quote": "Beta"
+    }
+  ]
+}

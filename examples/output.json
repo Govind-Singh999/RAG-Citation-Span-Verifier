@@ -1,0 +1,10 @@
+{
+  "valid": 1,
+  "invalid": 1,
+  "findings": [
+    {
+      "id": "b",
+      "reason": "quote_mismatch"
+    }
+  ]
+}
